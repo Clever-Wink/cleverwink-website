@@ -28,6 +28,9 @@ import "./globals.css";
 import { cn } from "@/lib/utils";
 import { GoogleAnalytics } from "@next/third-parties/google";
 
+import WhatsAppButton from "@/components/whatsapp-button";
+
+
 const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
 const inter = Inter({ subsets: ["latin"], weight: ["300", "400", "500"], variable: "--font-inter" });
@@ -85,10 +88,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             __html: JSON.stringify(orgJsonLd).replace(/</g, "\\u003c"),
           }}
         />
-        {children}</body>
+        {children}
+        <WhatsAppButton />
+        </body>
         {process.env.NEXT_PUBLIC_GA_ID && (
           <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />
         )}
+        
     </html>
   );
 }

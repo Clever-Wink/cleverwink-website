@@ -55,7 +55,15 @@ import { services } from "@/lib/services";
 import Reveal from "../reveal";
 import { sendGAEvent } from "@next/third-parties/google";
 
-const CONTACT_EMAIL = "info@cleverwink.ae";
+import { Mail, Phone } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
+import { CONTACT_EMAIL, CONTACT_PHONE, CONTACT_WHATSAPP, WHATSAPP_TEXT } from "@/lib/contact";
+// const CONTACT_WHATSAPP = "971545969333"; // digits only, in quotes
+
+// const WHATSAPP_TEXT = "Hi CLEVER WINK, I'd like to know more about your services.";
+
+// const CONTACT_PHONE = "+971 54 596 9333"; // replace with your real number
+// const CONTACT_EMAIL = "info@cleverwink.ae";
 const field =
   "w-full rounded-lg border border-fog bg-ink px-4 py-3 text-sm text-white outline-none transition placeholder:text-mist focus:border-signal";
 
@@ -68,20 +76,21 @@ export default function Contact({ defaultService = "" }: { defaultService?: stri
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
+const fields = Object.fromEntries(new FormData(form));
     setStatus("sending");
     setError("");
     try {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+        body: JSON.stringify(fields),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || "Something went wrong.");
       sendGAEvent("event", "generate_lead", {
-        form: "contact",
-        service: defaultService || "general",
-      });
+  form: "contact",
+  service: String(fields.service || "general"),
+});
       setStatus("sent");
     } catch (err) {
       setError(err instanceof Error ? err.message : `Something went wrong. Please email ${CONTACT_EMAIL}.`);
@@ -96,9 +105,41 @@ export default function Contact({ defaultService = "" }: { defaultService?: stri
           <p className="mb-3 text-sm font-medium uppercase tracking-[0.05em] text-arc">Contact</p>
           <Reveal><h2 className="text-4xl font-light tracking-tight md:text-5xl">Let&apos;s talk about what your business needs</h2></Reveal>
           <p className="mt-6 max-w-md text-mist">Tell us what you are working on. We&apos;ll reply by email and show you what we can build or automate.</p>
-          <a href={`mailto:${CONTACT_EMAIL}`} className="mt-8 inline-block font-mono text-sm text-white underline underline-offset-4">
-            {CONTACT_EMAIL}
-          </a>
+          <ul className="mt-8 space-y-4">
+  <li>
+    <a href={`mailto:${CONTACT_EMAIL}`} className="group inline-flex items-center gap-3 text-white">
+      <span className="grid size-10 place-items-center rounded-xl border border-signal/15 bg-signal/10 text-signal transition-transform duration-300 group-hover:scale-110">
+        <Mail className="size-5" strokeWidth={1.5} />
+      </span>
+      <span className="font-mono text-sm underline-offset-4 group-hover:underline">{CONTACT_EMAIL}</span>
+    </a>
+  </li>
+  <li>
+    <a
+      href={`tel:${CONTACT_PHONE.replace(/\s/g, "")}`}
+      className="group inline-flex items-center gap-3 text-white"
+    >
+      <span className="grid size-10 place-items-center rounded-xl border border-signal/15 bg-signal/10 text-signal transition-transform duration-300 group-hover:scale-110">
+        <Phone className="size-5" strokeWidth={1.5} />
+      </span>
+      <span className="font-mono text-sm underline-offset-4 group-hover:underline">{CONTACT_PHONE}</span>
+    </a>
+  </li>
+  {/* <li>
+  <a
+    href={`https://wa.me/${CONTACT_WHATSAPP}?text=${encodeURIComponent(WHATSAPP_TEXT)}`}
+    target="_blank"
+    rel="noopener noreferrer"
+    onClick={() => sendGAEvent("event", "whatsapp_click", { location: "contact" })}
+    className="group inline-flex items-center gap-3 text-white"
+  >
+    <span className="grid size-10 place-items-center rounded-xl border border-signal/15 bg-signal/10 text-signal transition-transform duration-300 group-hover:scale-110">
+      <FaWhatsapp className="size-5" />
+    </span>
+    <span className="font-mono text-sm underline-offset-4 group-hover:underline">Chat on WhatsApp</span>
+  </a>
+</li> */}
+</ul>
         </div>
 
         {status === "sent" ? (

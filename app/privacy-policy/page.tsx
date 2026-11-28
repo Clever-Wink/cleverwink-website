@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { COMPANY, LegalLayout, P, UL, type LegalSection } from "@/components/legal-layout";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | CLEVER WINK",
+  title: "Privacy Policy",
   description:
     "How CLEVER WINK collects, uses and protects your personal data, and the rights you have over it.",
   alternates: { canonical: "/privacy-policy" },

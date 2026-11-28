@@ -3,7 +3,7 @@ import Link from "next/link";
 import { COMPANY, LegalLayout, P, UL, type LegalSection } from "@/components/legal-layout";
 
 export const metadata: Metadata = {
-  title: "Terms of Service | CLEVER WINK",
+  title: "Terms of Service",
   description:
     "The terms that apply when you use the CLEVER WINK website and when you enquire about our services.",
   alternates: { canonical: "/terms-of-service" },

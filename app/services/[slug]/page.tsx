@@ -110,7 +110,7 @@ export default async function ServicePage({ params }: Props) {
 
         {/* 7. Other services + contact */}
         <ExploreServices currentSlug={s.slug} />
-        <Contact />
+        <Contact defaultService={s.title} />
       </main>
       <Footer />
     </>

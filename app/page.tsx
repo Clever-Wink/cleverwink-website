@@ -22,7 +22,7 @@ export default function Page() {
       {/* <Automations /> */}
       
       {/* <Works /> */}
-    <Testimonials />
+    {/* <Testimonials /> */}
       <Team />
       
       {/* <Clients /> */}

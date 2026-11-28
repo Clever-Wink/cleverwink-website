@@ -11,7 +11,7 @@ const links = [
   ["About", "/#about"],
   ["Services", "/#services"],
   ["Our Team", "/#team"],
-  ["Testimonials", "/#testimonials"],
+  // ["Testimonials", "/#testimonials"],
   ["Contact", "/#contact"],
 ];
 const socials = [
@@ -257,8 +257,8 @@ export function Navbar() {
 }
 
 
-import { MapPin, Mail } from "lucide-react";
-
+import { MapPin, Mail, Phone  } from "lucide-react";
+import { CONTACT_EMAIL, CONTACT_PHONE } from "@/lib/contact";
 // Keep your existing links and socials arrays.
 
 const serviceLinks = [
@@ -356,6 +356,15 @@ export function Footer() {
                 className="transition hover:text-white"
               >
                 info@cleverwink.ae
+              </a>
+            </li>
+            <li className="flex items-center gap-3">
+              <Phone className="size-4 shrink-0 text-fog" />
+              <a
+                href={`tel:${CONTACT_PHONE.replace(/[^\d+]/g, "")}`}
+                className="transition hover:text-white"
+              >
+                {CONTACT_PHONE}
               </a>
             </li>
           </ul>
