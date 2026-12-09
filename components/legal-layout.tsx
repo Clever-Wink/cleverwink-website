@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 
 // Fill these in before you deploy.
 export const COMPANY = {
-  name: "CLEVER WINK",
+  name: "Clever Wink LLC",
   email: "info@cleverwink.ae",
   website: "https://cleverwink.ae",
   licenseNo: "[Trade license number]",

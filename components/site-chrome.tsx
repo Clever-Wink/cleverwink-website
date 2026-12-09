@@ -389,7 +389,7 @@ export function Footer() {
 
       {/* Copyright */}
       <div className="mx-auto mt-12 flex max-w-[1350px] flex-col gap-3 border-t border-white/10 pt-6 text-xs text-fog sm:flex-row sm:items-center sm:justify-between">
-        <p>© 2026 CLEVER WINK. All rights reserved.</p>
+        <p>© 2026 Clever Wink LLC. All rights reserved.</p>
 
         <ul className="flex gap-5">
           <li>

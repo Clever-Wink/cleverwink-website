@@ -5,7 +5,7 @@ import { COMPANY, LegalLayout, P, UL, type LegalSection } from "@/components/leg
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
-    "The terms that apply when you use the CLEVER WINK website and when you enquire about our services.",
+    "The terms that apply when you use the Clever Wink LLC website and when you enquire about our services.",
   alternates: { canonical: "/terms-of-service" },
 };
 
