@@ -44,7 +44,7 @@ export const services: Service[] = [
       "Bring your sales, purchasing, inventory, finance and operations together in one integrated system. We configure ERP around how your business actually works, so you get clearer visibility, better coordination and less manual work.",
     ctaLabel: "Book an ERP Demo",
     heroDesktop: "/services/hero/erp-desktop.jpg",
-    heroMobile: "/services/hero/erp-mobile.jpg",
+    heroMobile: "/services/hero/erp-mobile.png",
 
     metaTitle: "ERP Implementation & Customisation UAE",
     metaDescription:
@@ -104,7 +104,7 @@ export const services: Service[] = [
       "We set up, customise and automate your CRM so leads are captured, followed up and tracked without manual work.",
     ctaLabel: "Book a CRM Demo",
     heroDesktop: "/services/hero/crm-desktop.jpg",
-    heroMobile: "/services/hero/crm-mobile.jpg",
+    heroMobile: "/services/hero/crm-mobile.png",
 
     metaTitle: "CRM Setup & Customisation Services",
     metaDescription:
@@ -161,7 +161,7 @@ export const services: Service[] = [
       "We set up and automate your HR processes, from employee records to leave approvals, so your team spends less time on admin.",
     ctaLabel: "Book an HRMS Demo",
     heroDesktop: "/services/hero/hrms-desktop.jpg",
-    heroMobile: "/services/hero/hrms-mobile.jpg",
+    heroMobile: "/services/hero/hrms-mobile.png",
 
     metaTitle: "HRMS Setup & HR Automation Services",
     metaDescription:
@@ -218,7 +218,7 @@ export const services: Service[] = [
       "We plan and run campaigns across search, social media and messaging, and connect them to your CRM so every enquiry is tracked.",
     ctaLabel: "Book a Marketing Call",
     heroDesktop: "/services/hero/digital-marketing-desktop.jpg",
-    heroMobile: "/services/hero/digital-marketing-mobile.jpg",
+    heroMobile: "/services/hero/digital-marketing-mobile.png",
 
     metaTitle: "Digital Marketing Services",
     metaDescription:
@@ -274,8 +274,8 @@ export const services: Service[] = [
     intro:
       "We design and build modern, fast websites that look professional on every device and are ready for search engines.",
     ctaLabel: "Get a Website Quote",
-    heroDesktop: "/services/hero/web-design-desktop.jpg",
-    heroMobile: "/services/hero/web-design-mobile.jpg",
+    heroDesktop: "/services/hero/web-design-desktop.png",
+    heroMobile: "/services/hero/web-design-mobile.png",
 
     metaTitle: "Web Design & Development Services",
     metaDescription:
