@@ -503,6 +503,8 @@ import {
   type MotionValue,
 } from "motion/react";
 import { ArrowUpRight, Lightbulb, TrendingUp, Workflow, type LucideIcon } from "lucide-react";
+ import Link from "next/link";
+
 
 const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
@@ -767,6 +769,9 @@ function StepPathMobile() {
 /* ---------- section ---------- */
 
 export default function About() {
+ 
+
+const link = `${B} underline-offset-4 decoration-signal/60 hover:underline hover:text-signal transition-colors`;
   return (
     <MotionConfig reducedMotion="user">
       <section id="about" className="relative overflow-x-clip bg-ink px-6 py-20 md:py-32">
@@ -787,21 +792,30 @@ export default function About() {
             <h2 className="text-4xl font-light tracking-tight md:text-5xl">
               <WordsReveal text="One team for your technology, marketing and brand" />
             </h2>
+          
 
-            <div className="mt-8 max-w-lg space-y-5 text-mist">
-              <motion.div {...fadeUp(0.4)}>
-                CLEVER WINK is a UAE-based company that helps growing businesses run and grow online. We build the systems you work in, such as{" "}
-                <strong className={B}>ERP</strong>, <strong className={B}>CRM</strong> and <strong className={B}>HRMS</strong>, plus websites and custom software.
-              </motion.div>
+<div className="mt-8 max-w-lg space-y-5 text-mist">
+  <motion.div {...fadeUp(0.4)}>
+    CLEVER WINK is a UAE-based company that helps growing businesses run and grow online. We build the systems you work in, such as{" "}
+    <Link href="/services/erp" className={link}>ERP</Link>,{" "}
+    <Link href="/services/crm" className={link}>CRM</Link> and{" "}
+    <Link href="/services/hrms" className={link}>HRMS</Link>, plus{" "}
+    <Link href="/services/web-design" className="underline-offset-4 hover:underline hover:text-white">websites</Link>{" "}
+    and custom software.
+  </motion.div>
 
-              <motion.div {...fadeUp(0.55)}>
-                We bring in customers through <strong className={B}>digital marketing</strong>, and we shape how your brand looks with graphic design, photography and video.
-              </motion.div>
+  <motion.div {...fadeUp(0.55)}>
+    We bring in customers through{" "}
+    <Link href="/services/digital-marketing" className={link}>digital marketing</Link>, and we shape how your brand looks with{" "}
+    <Link href="/services/design-creative" className="underline-offset-4 hover:underline hover:text-white">
+      graphic design, photography and video
+    </Link>.
+  </motion.div>
 
-              <motion.p {...fadeUp(0.7)} className="text-white">
-                Tell us what you need. We take it from idea to launch.
-              </motion.p>
-            </div>
+  <motion.p {...fadeUp(0.7)} className="text-white">
+    Tell us what you need. We take it from idea to launch.
+  </motion.p>
+</div>
 
             <motion.div {...fadeUp(0.85)} className="mt-8">
               <a

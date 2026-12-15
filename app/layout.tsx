@@ -65,7 +65,7 @@ const orgJsonLd = {
   legalName: "Clever Wink LLC",
   alternateName: ["CleverWink", "Clever Wink UAE"],
   url: "https://cleverwink.ae/",
-  logo: "https://cleverwink.ae/icon.png",
+  logo: "https://cleverwink.ae/icon.jpeg",
   description:
       "Clever Wink is a UAE-based company providing ERP, CRM and HRMS solutions, web design, digital marketing and creative services.",
     telephone: "+971545969333",

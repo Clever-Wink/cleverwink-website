@@ -137,7 +137,7 @@ export function Navbar() {
           }}
         >
           <Image
-            src="/CLEVER-WINK.png"
+            src="/LOGO_UPDATED.png"
             alt="CLEVER WINK"
             width={5843}
             height={1713}
@@ -278,7 +278,7 @@ export function Footer() {
         {/* Company */}
         <div>
           <Image
-            src="/clever-wink-logo.webp"
+            src="/LOGO_UPDATED.png"
             alt="CLEVER WINK - Business Solutions UAE"
             width={5413}
             height={1245}

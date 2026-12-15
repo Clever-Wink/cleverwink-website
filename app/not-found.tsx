@@ -7,7 +7,7 @@ export default function NotFound() {
       <header className="mx-auto w-full max-w-[1200px] py-6">
         <Link href="/" aria-label="CLEVER WINK home">
           {/* Use the same width/height as the logo in your navbar */}
-          <Image src="/clever-wink-logo.webp" alt="CLEVER WINK" width={600} height={150} className="h-8 w-auto md:h-10" />
+          <Image src="/LOGO_UPDATED.png" alt="CLEVER WINK" width={600} height={150} className="h-8 w-auto md:h-10" />
         </Link>
       </header>
 
